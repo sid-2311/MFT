@@ -42,7 +42,7 @@ export const metadata: OperationObject = {
     500: serverErrorResponse,
   },
   requiresAuth: true,
-  permission: "Access Forex Investment Management",
+  permission: "view.forex.investment",
 };
 
 export default async (data: Handler) => {
@@ -56,7 +56,7 @@ export default async (data: Handler) => {
       {
         model: models.user,
         as: "user",
-        attributes: ["firstName", "lastName", "email", "avatar"],
+        attributes: ["id", "firstName", "lastName", "email", "avatar"],
       },
       {
         model: models.forexPlan,

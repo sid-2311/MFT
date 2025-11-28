@@ -17,7 +17,7 @@ export const metadata: OperationObject = {
   },
   responses: storeRecordResponses(forexSignalSchema, "Forex Signal"),
   requiresAuth: true,
-  permission: "Access Forex Signal Management",
+  permission: "create.forex.signal",
 };
 
 export default async (data: Handler) => {

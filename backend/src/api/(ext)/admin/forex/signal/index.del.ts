@@ -31,7 +31,7 @@ export const metadata: OperationObject = {
   },
   responses: commonBulkDeleteResponses("Forex Signals"),
   requiresAuth: true,
-  permission: "Access Forex Signal Management",
+  permission: "delete.forex.signal",
 };
 
 export default async (data: Handler) => {

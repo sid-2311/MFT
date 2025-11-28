@@ -38,7 +38,7 @@ export const metadata: OperationObject = {
     404: notFoundMetadataResponse("Forex Investment"),
     500: serverErrorResponse,
   },
-  permission: "Access Forex Investment Management",
+  permission: "view.forex.investment",
   requiresAuth: true,
 };
 
@@ -49,7 +49,7 @@ export default async (data) => {
     {
       model: models.user,
       as: "user",
-      attributes: ["firstName", "lastName", "email", "avatar"],
+      attributes: ["id", "firstName", "lastName", "email", "avatar"],
     },
     {
       model: models.forexPlan,

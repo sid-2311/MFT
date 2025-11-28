@@ -10,7 +10,7 @@ export const metadata: OperationObject = {
   tags: ["Admin", "Forex", "Signals"],
   parameters: deleteRecordParams("Forex signal"),
   responses: deleteRecordResponses("Forex signal"),
-  permission: "Access Forex Signal Management",
+  permission: "delete.forex.signal",
   requiresAuth: true,
 };
 

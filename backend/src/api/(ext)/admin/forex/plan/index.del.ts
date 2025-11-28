@@ -31,7 +31,7 @@ export const metadata: OperationObject = {
   },
   responses: commonBulkDeleteResponses("Forex Plans"),
   requiresAuth: true,
-  permission: "Access Forex Plan Management",
+  permission: "delete.forex.plan",
 };
 
 export default async (data: Handler) => {

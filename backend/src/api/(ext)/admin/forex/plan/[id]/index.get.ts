@@ -37,7 +37,7 @@ export const metadata: OperationObject = {
     404: notFoundMetadataResponse("Forex Plan"),
     500: serverErrorResponse,
   },
-  permission: "Access Forex Plan Management",
+  permission: "view.forex.plan",
   requiresAuth: true,
 };
 

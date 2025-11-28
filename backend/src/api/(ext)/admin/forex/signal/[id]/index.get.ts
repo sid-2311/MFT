@@ -36,7 +36,7 @@ export const metadata: OperationObject = {
     404: notFoundMetadataResponse("Forex Signal"),
     500: serverErrorResponse,
   },
-  permission: "Access Forex Signal Management",
+  permission: "view.forex.signal",
   requiresAuth: true,
 };
 

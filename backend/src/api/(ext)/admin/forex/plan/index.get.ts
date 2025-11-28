@@ -42,7 +42,7 @@ export const metadata: OperationObject = {
     500: serverErrorResponse,
   },
   requiresAuth: true,
-  permission: "Access Forex Plan Management",
+  permission: "view.forex.plan",
 };
 
 export default async (data: Handler) => {
@@ -58,7 +58,6 @@ export default async (data: Handler) => {
       "maxProfit",
       "minAmount",
       "maxAmount",
-      "invested",
       "profitPercentage",
       "defaultProfit",
       "defaultResult",

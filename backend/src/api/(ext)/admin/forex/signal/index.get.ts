@@ -42,7 +42,7 @@ export const metadata: OperationObject = {
     500: serverErrorResponse,
   },
   requiresAuth: true,
-  permission: "Access Forex Signal Management",
+  permission: "view.forex.signal",
 };
 
 export default async (data: Handler) => {

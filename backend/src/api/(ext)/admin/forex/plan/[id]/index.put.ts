@@ -27,7 +27,7 @@ export const metadata: OperationObject = {
   },
   responses: updateRecordResponses("Forex Plan"),
   requiresAuth: true,
-  permission: "Access Forex Plan Management",
+  permission: "edit.forex.plan",
 };
 
 export default async (data) => {
@@ -42,7 +42,6 @@ export default async (data) => {
     maxProfit,
     minAmount,
     maxAmount,
-    invested,
     profitPercentage,
     status,
     defaultProfit,
@@ -53,18 +52,19 @@ export default async (data) => {
     walletType,
   } = body;
 
-const relations = durations ? [
-  {
-    model: "forexPlanDuration",
-    method: "addDurations",
-    data: durations.map((duration) => duration.value),
-    fields: {
-      source: "planId",
-      target: "durationId",
-    },
-  },
-] : [];
-
+  const relations = durations
+    ? [
+        {
+          model: "forexPlanDuration",
+          method: "addDurations",
+          data: durations.map((duration) => duration.value),
+          fields: {
+            source: "planId",
+            target: "durationId",
+          },
+        },
+      ]
+    : [];
 
   return await updateRecord(
     "forexPlan",
@@ -78,7 +78,6 @@ const relations = durations ? [
       maxProfit,
       minAmount,
       maxAmount,
-      invested,
       profitPercentage,
       status,
       defaultProfit,
@@ -87,7 +86,7 @@ const relations = durations ? [
       currency,
       walletType,
     },
-    undefined,
+    false,
     relations
   );
 };

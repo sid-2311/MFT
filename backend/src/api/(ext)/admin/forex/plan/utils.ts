@@ -103,7 +103,6 @@ export const forexPlanUpdateSchema = {
     maxProfit,
     minAmount,
     maxAmount,
-    invested,
     profitPercentage,
     status,
     defaultProfit,

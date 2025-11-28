@@ -10,7 +10,7 @@ export const metadata: OperationObject = {
   tags: ["Admin", "Forex", "Investments"],
   parameters: deleteRecordParams("Forex investment"),
   responses: deleteRecordResponses("Forex investment"),
-  permission: "Access Forex Investment Management",
+  permission: "delete.forex.investment",
   requiresAuth: true,
 };
 

@@ -23,7 +23,7 @@ export const metadata: OperationObject = {
     "Forex Investment"
   ),
   requiresAuth: true,
-  permission: "Access Forex Investment Management",
+  permission: "create.forex.investment",
 };
 
 export default async (data: Handler) => {

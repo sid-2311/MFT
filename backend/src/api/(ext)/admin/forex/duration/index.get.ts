@@ -42,7 +42,7 @@ export const metadata: OperationObject = {
     500: serverErrorResponse,
   },
   requiresAuth: true,
-  permission: "Access Forex Duration Management",
+  permission: "view.forex.duration",
 };
 
 export default async (data: Handler) => {

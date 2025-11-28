@@ -17,7 +17,7 @@ export const metadata: OperationObject = {
   },
   responses: storeRecordResponses(forexAccountStoreSchema, "Forex Account"),
   requiresAuth: true,
-  permission: "Access Forex Account Management",
+  permission: "create.forex.account",
 };
 
 export default async (data: Handler) => {

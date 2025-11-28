@@ -36,7 +36,7 @@ export const metadata: OperationObject = {
     404: notFoundMetadataResponse("Forex Duration"),
     500: serverErrorResponse,
   },
-  permission: "Access Forex Duration Management",
+  permission: "view.forex.duration",
   requiresAuth: true,
 };
 

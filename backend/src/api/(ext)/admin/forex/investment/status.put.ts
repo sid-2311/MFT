@@ -29,7 +29,7 @@ export const metadata: OperationObject = {
   },
   responses: updateRecordResponses("Forex Investment"),
   requiresAuth: true,
-  permission: "Access Forex Investment Management",
+  permission: "edit.forex.investment",
 };
 
 export default async (data: Handler) => {

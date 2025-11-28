@@ -17,7 +17,7 @@ export const metadata: OperationObject = {
   },
   responses: storeRecordResponses(forexPlanStoreSchema, "Forex Plan"),
   requiresAuth: true,
-  permission: "Access Forex Plan Management",
+  permission: "create.forex.plan",
 };
 
 export default async (data: Handler) => {
@@ -42,18 +42,19 @@ export default async (data: Handler) => {
     walletType,
   } = body;
 
-const relations = durations ? [
-  {
-    model: "forexPlanDuration",
-    method: "addDurations",
-    data: durations.map((duration) => duration.value),
-    fields: {
-      source: "planId",
-      target: "durationId",
-    },
-  },
-] : [];
-
+  const relations = durations
+    ? [
+        {
+          model: "forexPlanDuration",
+          method: "addDurations",
+          data: durations.map((duration) => duration.value),
+          fields: {
+            source: "planId",
+            target: "durationId",
+          },
+        },
+      ]
+    : [];
 
   return await storeRecord({
     model: "forexPlan",

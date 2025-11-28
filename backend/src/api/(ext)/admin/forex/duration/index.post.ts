@@ -17,7 +17,7 @@ export const metadata: OperationObject = {
   },
   responses: storeRecordResponses(forexDurationStoreSchema, "Forex Duration"),
   requiresAuth: true,
-  permission: "Access Forex Duration Management",
+  permission: "create.forex.duration",
 };
 
 export default async (data: Handler) => {

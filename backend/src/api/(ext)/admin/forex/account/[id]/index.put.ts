@@ -27,7 +27,7 @@ export const metadata: OperationObject = {
   },
   responses: updateRecordResponses("Forex Account"),
   requiresAuth: true,
-  permission: "Access Forex Account Management",
+  permission: "edit.forex.account",
 };
 
 export default async (data) => {

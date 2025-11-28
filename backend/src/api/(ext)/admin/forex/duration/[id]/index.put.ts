@@ -27,7 +27,7 @@ export const metadata: OperationObject = {
   },
   responses: updateRecordResponses("Forex Duration"),
   requiresAuth: true,
-  permission: "Access Forex Duration Management",
+  permission: "edit.forex.duration",
 };
 
 export default async (data) => {
