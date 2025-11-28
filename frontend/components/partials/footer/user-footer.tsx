@@ -76,11 +76,11 @@ export function SiteFooter() {
                 <div className="w-12 h-12 bg-gradient-to-r from-blue-600 to-purple-600 rounded-xl flex items-center justify-center">
                   <TrendingUp className="w-6 h-6 text-white" />
                 </div>
-                <span className="text-2xl font-bold text-slate-900 dark:text-white">{siteName}</span>
+                <span className="text-2xl font-bold text-slate-900 dark:text-white">MTP</span>
               </div>
               
               <p className="text-slate-600 dark:text-gray-300 mb-6 leading-relaxed max-w-md">
-                {siteDescription}
+             MTP is a cryptocurrency exchange platform, where you can trade Bitcoin, Ethereum, Iitecoin, and other cryptocurrencies.
               </p>
             </motion.div>
 
@@ -195,7 +195,7 @@ export function SiteFooter() {
                 transition={{ duration: 0.6, delay: 0.6 }}
                 className="text-slate-500 dark:text-gray-400 text-sm text-center md:text-left"
               >
-                © 2025 {siteName}. {t("all_rights_reserved")}.
+                © 2025 MTP. {t("all_rights_reserved")}.
               </motion.div>
               
               <motion.div
